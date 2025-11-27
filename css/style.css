@@ -1,0 +1,116 @@
+	/* CORPO */
+
+body {
+	font-family: Nunito, sans-serif;
+	color: #1c1c1c;
+}
+
+h1, h2, h3 {
+	font-family: Asap, sans-serif;
+	color: #000000;
+}
+
+
+
+	/* Navegação */
+
+	nav {
+			display: flex;
+			flex-direction: column;
+			align-items: center;
+			background-color: #4A1878;
+	}
+
+	nav > a {
+
+				text-decoration: none;			
+				color: #FFFFFF;
+				font-weight: 800;
+				font-size: 32px;
+				font-family: Yellowtail, serif;
+}
+
+	nav ul {
+
+			display: flex;
+			flex-direction: column;
+			align-items: center;
+			list-style: none;
+			padding: 0;
+			width: 100%;
+	
+}
+
+nav ul li {
+
+			text-align: center;
+			width: 100%;
+}
+
+nav ul li a {
+
+			display: inline-block;
+			padding: 10px 0;
+			width: 100%;
+			text-decoration: none;
+			color: #23AFAC;
+}
+
+/*Cabeçalho*/
+
+header {
+
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		background-size: cover;
+		background-repeat: no-repeat;
+		background-position: center;
+		color: #187876;
+		text-align: center;
+		padding: 20px;
+
+}
+
+header h1{
+
+	color: ##23AFAC;
+
+}
+
+header p{
+	margin-bottom: 2em;
+
+
+}
+#sobre {
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		text-align:
+		padding: 10px 10px 20px 20px;
+		background-color: #FFFFFF;
+		color: #23AFAC;
+}
+
+#sobe h2 {
+	color: #000000;
+}
+
+#sobre p {
+	margin-bottom: 2.5em;
+	max-width: 1000px;
+
+}
+
+#sobre .botao {
+
+	background-color: #000000;
+	color: #1c1c1c;
+
+
+
+}
+
+
+
